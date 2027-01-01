@@ -2,23 +2,14 @@
   {
     "url": "https://www.primevideo.com/-/de/livetv",
     "final_url": "https://www.primevideo.com/-/de/livetv",
-    "ok": false,
-    "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
-    "bytes": 0,
-    "json_blocks": 0,
-    "html_keyword_hits": []
-  },
-  {
-    "url": "https://www.primevideo.com/-/en/livetv",
-    "final_url": "https://www.primevideo.com/-/en/livetv",
     "ok": true,
     "error": "",
-    "bytes": 1733532,
+    "bytes": 1715239,
     "json_blocks": 77,
     "html_keyword_hits": [
       {
         "keyword": "prime",
-        "count": 86
+        "count": 87
       },
       {
         "keyword": "prime video",
@@ -26,15 +17,11 @@
       },
       {
         "keyword": "sport",
-        "count": 122
+        "count": 114
       },
       {
         "keyword": "sports",
-        "count": 107
-      },
-      {
-        "keyword": "live tv",
-        "count": 11
+        "count": 75
       },
       {
         "keyword": "livetv",
@@ -42,7 +29,7 @@
       },
       {
         "keyword": "linear",
-        "count": 2397
+        "count": 2351
       },
       {
         "keyword": "channel",
@@ -50,37 +37,41 @@
       },
       {
         "keyword": "station",
-        "count": 1360
+        "count": 1310
       },
       {
         "keyword": "schedule",
-        "count": 49
-      },
-      {
-        "keyword": "atp",
-        "count": 6
+        "count": 46
       },
       {
         "keyword": "wta",
-        "count": 6
+        "count": 3
       },
       {
-        "keyword": "football",
-        "count": 13
+        "keyword": "fußball",
+        "count": 5
+      },
+      {
+        "keyword": "fussball",
+        "count": 1
+      },
+      {
+        "keyword": "world cup",
+        "count": 7
       },
       {
         "keyword": "wm",
-        "count": 291
+        "count": 343
       },
       {
         "keyword": "soccer",
-        "count": 7
+        "count": 15
       }
     ]
   },
   {
-    "url": "https://www.primevideo.com/-/de/sports?ref_=atv_hm_sports_c_9zZ8D2_hom",
-    "final_url": "https://www.primevideo.com/-/de/sports?ref_=atv_hm_sports_c_9zZ8D2_hom",
+    "url": "https://www.primevideo.com/-/en/livetv",
+    "final_url": "https://www.primevideo.com/-/en/livetv",
     "ok": false,
     "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
     "bytes": 0,
@@ -88,16 +79,16 @@
     "html_keyword_hits": []
   },
   {
-    "url": "https://www.primevideo.com/-/en/sports?ref_=atv_hm_sports_c_9zZ8D2_hom",
-    "final_url": "https://www.primevideo.com/-/en/sports?ref_=atv_hm_sports_c_9zZ8D2_hom",
+    "url": "https://www.primevideo.com/-/de/sports?ref_=atv_hm_sports_c_9zZ8D2_hom",
+    "final_url": "https://www.primevideo.com/-/de/sports?ref_=atv_hm_sports_c_9zZ8D2_hom",
     "ok": true,
     "error": "",
-    "bytes": 1617618,
+    "bytes": 1583675,
     "json_blocks": 134,
     "html_keyword_hits": [
       {
         "keyword": "prime",
-        "count": 235
+        "count": 238
       },
       {
         "keyword": "prime video",
@@ -105,11 +96,89 @@
       },
       {
         "keyword": "sport",
-        "count": 362
+        "count": 659
       },
       {
         "keyword": "sports",
-        "count": 335
+        "count": 336
+      },
+      {
+        "keyword": "livetv",
+        "count": 4
+      },
+      {
+        "keyword": "linear",
+        "count": 1340
+      },
+      {
+        "keyword": "channel",
+        "count": 1482
+      },
+      {
+        "keyword": "station",
+        "count": 580
+      },
+      {
+        "keyword": "schedule",
+        "count": 21
+      },
+      {
+        "keyword": "tennis",
+        "count": 31
+      },
+      {
+        "keyword": "atp",
+        "count": 9
+      },
+      {
+        "keyword": "wta",
+        "count": 12
+      },
+      {
+        "keyword": "fußball",
+        "count": 9
+      },
+      {
+        "keyword": "football",
+        "count": 65
+      },
+      {
+        "keyword": "world cup",
+        "count": 4
+      },
+      {
+        "keyword": "wm",
+        "count": 337
+      },
+      {
+        "keyword": "soccer",
+        "count": 20
+      }
+    ]
+  },
+  {
+    "url": "https://www.primevideo.com/-/en/sports?ref_=atv_hm_sports_c_9zZ8D2_hom",
+    "final_url": "https://www.primevideo.com/-/en/sports?ref_=atv_hm_sports_c_9zZ8D2_hom",
+    "ok": true,
+    "error": "",
+    "bytes": 1594871,
+    "json_blocks": 134,
+    "html_keyword_hits": [
+      {
+        "keyword": "prime",
+        "count": 238
+      },
+      {
+        "keyword": "prime video",
+        "count": 16
+      },
+      {
+        "keyword": "sport",
+        "count": 390
+      },
+      {
+        "keyword": "sports",
+        "count": 367
       },
       {
         "keyword": "live tv",
@@ -121,11 +190,11 @@
       },
       {
         "keyword": "linear",
-        "count": 1341
+        "count": 1340
       },
       {
         "keyword": "channel",
-        "count": 1520
+        "count": 1482
       },
       {
         "keyword": "station",
@@ -137,31 +206,31 @@
       },
       {
         "keyword": "tennis",
-        "count": 28
+        "count": 31
       },
       {
         "keyword": "atp",
-        "count": 12
+        "count": 6
       },
       {
         "keyword": "wta",
-        "count": 17
+        "count": 13
       },
       {
         "keyword": "football",
-        "count": 112
+        "count": 111
       },
       {
         "keyword": "world cup",
-        "count": 18
+        "count": 6
       },
       {
         "keyword": "wm",
-        "count": 359
+        "count": 392
       },
       {
         "keyword": "soccer",
-        "count": 28
+        "count": 39
       }
     ]
   },
@@ -170,12 +239,12 @@
     "final_url": "https://www.amazon.de/-/de/gp/video/livetv",
     "ok": true,
     "error": "",
-    "bytes": 2101916,
+    "bytes": 2045492,
     "json_blocks": 99,
     "html_keyword_hits": [
       {
         "keyword": "prime",
-        "count": 129
+        "count": 131
       },
       {
         "keyword": "amazon prime",
@@ -187,11 +256,11 @@
       },
       {
         "keyword": "sport",
-        "count": 142
+        "count": 146
       },
       {
         "keyword": "sports",
-        "count": 107
+        "count": 87
       },
       {
         "keyword": "livetv",
@@ -199,7 +268,7 @@
       },
       {
         "keyword": "linear",
-        "count": 3544
+        "count": 3358
       },
       {
         "keyword": "channel",
@@ -207,7 +276,7 @@
       },
       {
         "keyword": "station",
-        "count": 1535
+        "count": 1487
       },
       {
         "keyword": "schedule",
@@ -215,27 +284,31 @@
       },
       {
         "keyword": "atp",
-        "count": 6
+        "count": 3
       },
       {
         "keyword": "wta",
-        "count": 12
+        "count": 3
       },
       {
         "keyword": "fußball",
+        "count": 10
+      },
+      {
+        "keyword": "fussball",
         "count": 2
       },
       {
-        "keyword": "football",
-        "count": 9
+        "keyword": "world cup",
+        "count": 7
       },
       {
         "keyword": "wm",
-        "count": 605
+        "count": 729
       },
       {
         "keyword": "soccer",
-        "count": 4
+        "count": 17
       }
     ]
   },
@@ -244,12 +317,12 @@
     "final_url": "https://www.amazon.de/-/en/gp/video/livetv",
     "ok": true,
     "error": "",
-    "bytes": 2089121,
+    "bytes": 2025096,
     "json_blocks": 99,
     "html_keyword_hits": [
       {
         "keyword": "prime",
-        "count": 127
+        "count": 135
       },
       {
         "keyword": "amazon prime",
@@ -261,15 +334,15 @@
       },
       {
         "keyword": "sport",
-        "count": 146
+        "count": 124
       },
       {
         "keyword": "sports",
-        "count": 127
+        "count": 99
       },
       {
         "keyword": "live tv",
-        "count": 4
+        "count": 6
       },
       {
         "keyword": "livetv",
@@ -277,7 +350,7 @@
       },
       {
         "keyword": "linear",
-        "count": 3544
+        "count": 3358
       },
       {
         "keyword": "channel",
@@ -285,27 +358,31 @@
       },
       {
         "keyword": "station",
-        "count": 1537
+        "count": 1489
       },
       {
         "keyword": "schedule",
-        "count": 51
+        "count": 49
       },
       {
         "keyword": "atp",
-        "count": 9
+        "count": 3
+      },
+      {
+        "keyword": "wta",
+        "count": 3
       },
       {
         "keyword": "football",
-        "count": 13
+        "count": 6
       },
       {
         "keyword": "wm",
-        "count": 594
+        "count": 625
       },
       {
         "keyword": "soccer",
-        "count": 10
+        "count": 37
       }
     ]
   },
@@ -314,12 +391,12 @@
     "final_url": "https://www.amazon.de/-/de/gp/video/sports",
     "ok": true,
     "error": "",
-    "bytes": 1239020,
-    "json_blocks": 90,
+    "bytes": 1236258,
+    "json_blocks": 89,
     "html_keyword_hits": [
       {
         "keyword": "prime",
-        "count": 623
+        "count": 618
       },
       {
         "keyword": "amazon prime",
@@ -331,11 +408,11 @@
       },
       {
         "keyword": "sport",
-        "count": 213
+        "count": 215
       },
       {
         "keyword": "sports",
-        "count": 158
+        "count": 160
       },
       {
         "keyword": "linear",
@@ -343,7 +420,7 @@
       },
       {
         "keyword": "channel",
-        "count": 676
+        "count": 702
       },
       {
         "keyword": "station",
@@ -358,12 +435,20 @@
         "count": 1
       },
       {
+        "keyword": "wta",
+        "count": 2
+      },
+      {
         "keyword": "fußball",
-        "count": 36
+        "count": 37
+      },
+      {
+        "keyword": "football",
+        "count": 1
       },
       {
         "keyword": "wm",
-        "count": 275
+        "count": 269
       }
     ]
   },
@@ -372,12 +457,12 @@
     "final_url": "https://www.amazon.de/-/en/gp/video/sports",
     "ok": true,
     "error": "",
-    "bytes": 1233465,
-    "json_blocks": 90,
+    "bytes": 1325737,
+    "json_blocks": 85,
     "html_keyword_hits": [
       {
         "keyword": "prime",
-        "count": 633
+        "count": 808
       },
       {
         "keyword": "amazon prime",
@@ -389,11 +474,11 @@
       },
       {
         "keyword": "sport",
-        "count": 205
+        "count": 206
       },
       {
         "keyword": "sports",
-        "count": 180
+        "count": 181
       },
       {
         "keyword": "linear",
@@ -401,7 +486,7 @@
       },
       {
         "keyword": "channel",
-        "count": 688
+        "count": 893
       },
       {
         "keyword": "station",
@@ -412,28 +497,28 @@
         "count": 4
       },
       {
-        "keyword": "tennis",
-        "count": 1
-      },
-      {
         "keyword": "australian open",
         "count": 1
       },
       {
-        "keyword": "football",
-        "count": 26
-      },
-      {
-        "keyword": "world cup",
+        "keyword": "wta",
         "count": 2
       },
       {
+        "keyword": "football",
+        "count": 16
+      },
+      {
+        "keyword": "world cup",
+        "count": 3
+      },
+      {
         "keyword": "wm",
-        "count": 281
+        "count": 298
       },
       {
         "keyword": "soccer",
-        "count": 5
+        "count": 6
       }
     ]
   }
